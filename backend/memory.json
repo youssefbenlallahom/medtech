@@ -1,0 +1,341 @@
+{
+  "generated_at": "2026-02-15T05:03:25+00:00",
+  "current_task": "Using Sans titre - Google Chrome",
+  "recent_searches": [],
+  "open_tabs_count": 0,
+  "open_tabs": [],
+  "recent_activity": [
+    {
+      "time": "2026-02-15T05:01:34+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Device Activation - Google Chrome",
+      "domain": "Device Activation - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Device Activation - Google Chrome",
+        "app": "Device Activation - Google Chrome",
+        "duration": 5.507298231124878
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:01:44+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Device Activation - Google Chrome",
+      "domain": "Device Activation - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Device Activation - Google Chrome",
+        "app": "Device Activation - Google Chrome",
+        "duration": 15.517720699310303
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:01:54+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Device Activation - Google Chrome",
+      "domain": "Device Activation - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Device Activation - Google Chrome",
+        "app": "Device Activation - Google Chrome",
+        "duration": 25.53090238571167
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:04+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Device Activation - Google Chrome",
+      "domain": "Device Activation - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Device Activation - Google Chrome",
+        "app": "Device Activation - Google Chrome",
+        "duration": 35.544188022613525
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:14+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Device Activation - Google Chrome",
+      "domain": "Device Activation - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Device Activation - Google Chrome",
+        "app": "Device Activation - Google Chrome",
+        "duration": 45.55630540847778
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:24+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "DouaBoudokhan/MedTech_AIMinds - Google Chrome",
+      "domain": "DouaBoudokhan/MedTech_AIMinds - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "DouaBoudokhan/MedTech_AIMinds - Google Chrome",
+        "app": "DouaBoudokhan/MedTech_AIMinds - Google Chrome",
+        "duration": 55.568020820617676
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:24+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Sans titre - Google Chrome",
+      "domain": "Sans titre - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Sans titre - Google Chrome",
+        "app": "Sans titre - Google Chrome",
+        "duration": 56.069406270980835
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:24+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "medtech - Antigravity - test.py",
+      "domain": "medtech - Antigravity - test.py",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "medtech - Antigravity - test.py",
+        "app": "medtech - Antigravity - test.py",
+        "duration": 0
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:34+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "medtech - Antigravity - test.py",
+      "domain": "medtech - Antigravity - test.py",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "medtech - Antigravity - test.py",
+        "app": "medtech - Antigravity - test.py",
+        "duration": 9.509047746658325
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:36+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "medtech - Antigravity - test.py",
+      "domain": "medtech - Antigravity - test.py",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "medtech - Antigravity - test.py",
+        "app": "medtech - Antigravity - test.py",
+        "duration": 11.511584520339966
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:36+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Sans titre - Google Chrome",
+      "domain": "Sans titre - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Sans titre - Google Chrome",
+        "app": "Sans titre - Google Chrome",
+        "duration": 0
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:44+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Confirm access - Google Chrome",
+      "domain": "Confirm access - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Confirm access - Google Chrome",
+        "app": "Confirm access - Google Chrome",
+        "duration": 8.010690450668335
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:50+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Sans titre - Google Chrome",
+      "domain": "Sans titre - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Sans titre - Google Chrome",
+        "app": "Sans titre - Google Chrome",
+        "duration": 14.018490314483643
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:50+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "medtech - Antigravity - test.py",
+      "domain": "medtech - Antigravity - test.py",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "medtech - Antigravity - test.py",
+        "app": "medtech - Antigravity - test.py",
+        "duration": 0
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:54+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "medtech - Antigravity - test.py",
+      "domain": "medtech - Antigravity - test.py",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "medtech - Antigravity - test.py",
+        "app": "medtech - Antigravity - test.py",
+        "duration": 4.004421949386597
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:59+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "medtech - Antigravity - test.py",
+      "domain": "medtech - Antigravity - test.py",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "medtech - Antigravity - test.py",
+        "app": "medtech - Antigravity - test.py",
+        "duration": 9.01027226448059
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:02:59+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Sans titre - Google Chrome",
+      "domain": "Sans titre - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Sans titre - Google Chrome",
+        "app": "Sans titre - Google Chrome",
+        "duration": 0
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:03:04+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Device Activation - Google Chrome",
+      "domain": "Device Activation - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Device Activation - Google Chrome",
+        "app": "Device Activation - Google Chrome",
+        "duration": 5.008065938949585
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:03:14+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "Device Activation - Google Chrome",
+      "domain": "Device Activation - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "Device Activation - Google Chrome",
+        "app": "Device Activation - Google Chrome",
+        "duration": 15.020182609558105
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-15T05:03:24+00:00",
+      "event": "WINDOW_FOCUS",
+      "tab_id": "",
+      "page_type": "desktop_app",
+      "title": "New Personal Access Token (Classic) - Google Chrome",
+      "domain": "New Personal Access Token (Classic) - Google Chrome",
+      "url": "",
+      "intent": {
+        "action": "using_app",
+        "subject": "New Personal Access Token (Classic) - Google Chrome",
+        "app": "New Personal Access Token (Classic) - Google Chrome",
+        "duration": 25.031956672668457
+      },
+      "content": ""
+    }
+  ],
+  "visited_domains": [
+    "www.youtube.com",
+    "www.mytek.tn",
+    "fr.wikipedia.org"
+  ],
+  "current_window": {
+    "type": "window_focus",
+    "status": "start",
+    "app": "Sans titre - Google Chrome",
+    "title": "Sans titre - Google Chrome",
+    "timestamp": "2026-02-15T05:02:59+00:00"
+  }
+}

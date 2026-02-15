@@ -1,0 +1,66 @@
+{
+  "generated_at": "2026-02-15T00:26:46+00:00",
+  "current_task": "",
+  "recent_searches": [],
+  "open_tabs_count": 1,
+  "open_tabs": [
+    {
+      "title": "Wikipédia, l'encyclopédie libre",
+      "domain": "fr.wikipedia.org",
+      "page_type": "webpage",
+      "intent": {
+        "action": "viewing",
+        "subject": "Wikipédia, l'encyclopédie libre"
+      },
+      "content": "Aller au contenu Menu principal Rechercher Faire un don Créer un compte Se connecter Wiki Loves Folklore Photographiez votre culture locale, aidez Wikipédia et gagnez des prix ! PARTICIPATE NOW [Aidez-nous à traduire !] Bienvenue sur Wikipédia 345 la",
+      "products": [
+        "Bienvenue sur Wikipédia"
+      ]
+    }
+  ],
+  "recent_activity": [
+    {
+      "time": "2026-02-14T23:53:10+00:00",
+      "event": "OPENED",
+      "tab_id": "cdp-17CB29C7C9FB375F911B3C7B6F1FCD37",
+      "page_type": "webpage",
+      "title": "Nouvel onglet",
+      "domain": "newtab",
+      "intent": {
+        "action": "viewing",
+        "subject": "Nouvel onglet"
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-14T23:53:18+00:00",
+      "event": "UPDATED",
+      "tab_id": "cdp-17CB29C7C9FB375F911B3C7B6F1FCD37",
+      "page_type": "webpage",
+      "title": "Wikipédia, l'encyclopédie libre",
+      "domain": "fr.wikipedia.org",
+      "intent": {
+        "action": "viewing",
+        "subject": "Wikipédia, l'encyclopédie libre"
+      },
+      "content": ""
+    },
+    {
+      "time": "2026-02-14T23:53:26+00:00",
+      "event": "UPDATED",
+      "tab_id": "cdp-17CB29C7C9FB375F911B3C7B6F1FCD37",
+      "page_type": "webpage",
+      "title": "Wikipédia, l'encyclopédie libre",
+      "domain": "fr.wikipedia.org",
+      "intent": {
+        "action": "viewing",
+        "subject": "Wikipédia, l'encyclopédie libre"
+      },
+      "content": "Aller au contenu Menu principal Rechercher Faire un don Créer un compte Se connecter Wiki Loves Folklore Photographiez votre culture locale, aidez Wikipédia et gagnez des prix ! PARTICIPATE NOW [Aidez-nous à traduire !] Bienvenue sur Wikipédia 345 la"
+    }
+  ],
+  "visited_domains": [
+    "newtab",
+    "fr.wikipedia.org"
+  ]
+}
